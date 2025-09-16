@@ -5,3 +5,7 @@ h1 {
     font-size: 22px;
 
 }
+a {
+    display: block;
+    margin-top: 20px;
+}
